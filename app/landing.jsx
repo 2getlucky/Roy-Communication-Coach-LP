@@ -471,6 +471,7 @@ function SeatModal({ dialog }) {
   function handleSubmit(e) {
     e.preventDefault()
     setSubmitted(true)
+    window.location.href = "https://pages.razorpay.com/stores/st_UCm6RIVvL4C8xq"
   }
 
   return (
